@@ -1,0 +1,27 @@
+Abtract data types (Abtraction)
+
+Data structure (Implementation)
+
+Algorithms
+- Thời gian thực thi
++ Quy trình thời gian thực thi -> độ tăng theo số lượng input
+- Dung lượng thực thi
+- Công sức dev
+
+BigO Notation và ví dụ
+O(1) , O(Log(n)), O(n), (OnLog(n)), O(n^2), O(n^3), O(B^n) với B >1, O(n!)
+----> Độ phức tạp tăng dần
+
+n: input size
+C: constant
+F(n): Function -> lấy trường hợp tệ nhất
+
+O(C) ---> cố định ; vd: while( i < 100) i++
+O(n) ---> linear ; vd: while( i < n) i++
+O(n^2) ---> vd: thường lồng vòng lặp với nhau
+for i
+    for j
+Thường lấy trường hợp tệ nhất là O(n^2)
+nhưng bản chất khi tính bằng cong thức sẽ khác nhau
+
+Onlog(n)
