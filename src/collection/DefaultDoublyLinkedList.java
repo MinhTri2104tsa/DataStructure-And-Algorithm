@@ -201,18 +201,29 @@ public class DefaultDoublyLinkedList<T> implements DoublyLinkedList<T>{
     @Override
     public Iterator<T> iterator() {
         return new Iterator<T>(){
+            private boolean isEntering = true;
             private Node<T> currentNode = head;
 
             @Override
             public boolean hasNext(){
+                if(isEntering){
+                    return head != null;
+                }
                 return currentNode.getNext() != null;
             }
 
             @Override
             public T next() {
-                T  data = currentNode.getData();
-                currentNode = currentNode.getNext();
-                return null;
+                T  data = null;
+                if(isEntering){
+                    data = head.getData();
+                    currentNode = head;
+                    isEntering = false;
+                }else{
+                    currentNode = currentNode.getNext();
+                    data = currentNode.getData();
+                }
+                return data;
             }
         };
     }
